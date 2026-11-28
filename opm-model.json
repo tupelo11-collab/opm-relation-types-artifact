@@ -1,0 +1,198 @@
+{
+  "logicalModel": {
+    "elements": [
+      {
+        "id": "b74def59-8857-43fb-a7b9-f35cd2370088",
+        "type": "OBJECT",
+        "name": "Cyber Threats",
+        "essence": "INFORMATIONAL",
+        "affiliation": "SYSTEMIC"
+      },
+      {
+        "id": "24f1f6db-8776-4a7c-8318-223306a555a4",
+        "type": "OBJECT",
+        "name": "Prompt Injection Detection Set",
+        "essence": "INFORMATIONAL",
+        "affiliation": "SYSTEMIC"
+      },
+      {
+        "id": "059cb338-178c-437f-9f2c-ef5d44e73b6c",
+        "type": "OBJECT",
+        "name": "AI Security Policy",
+        "essence": "INFORMATIONAL",
+        "affiliation": "SYSTEMIC"
+      },
+      {
+        "id": "e4b1f05c-a912-4ec5-bade-e8b2025342ea",
+        "type": "OBJECT",
+        "name": "Audit Logging Requirement Set",
+        "essence": "INFORMATIONAL",
+        "affiliation": "SYSTEMIC"
+      },
+      {
+        "id": "d449f730-1c44-472c-9ae9-66c33df57263",
+        "type": "PROCESS",
+        "name": "Prompt Injection Detecting",
+        "essence": "INFORMATIONAL",
+        "affiliation": "SYSTEMIC"
+      },
+      {
+        "id": "d2081f22-38ef-4e30-b32a-c56e0eb14545",
+        "type": "OBJECT",
+        "name": "Red Team Report",
+        "essence": "INFORMATIONAL",
+        "affiliation": "SYSTEMIC"
+      }
+    ],
+    "links": [
+      {
+        "id": "f7fca226-8fa7-40db-a4aa-02221054514d",
+        "type": "TAGGED_STRUCTURAL",
+        "sourceId": "b74def59-8857-43fb-a7b9-f35cd2370088",
+        "targetId": "059cb338-178c-437f-9f2c-ef5d44e73b6c",
+        "tag": "motivate"
+      },
+      {
+        "id": "eb3fbd12-043f-461d-8d28-07d0f4b6b405",
+        "type": "TAGGED_STRUCTURAL",
+        "sourceId": "059cb338-178c-437f-9f2c-ef5d44e73b6c",
+        "targetId": "e4b1f05c-a912-4ec5-bade-e8b2025342ea",
+        "tag": "specifies"
+      },
+      {
+        "id": "76eaa87a-96d5-4c32-a615-f7e44a89915b",
+        "type": "INSTRUMENT",
+        "sourceId": "24f1f6db-8776-4a7c-8318-223306a555a4",
+        "targetId": "d449f730-1c44-472c-9ae9-66c33df57263"
+      },
+      {
+        "id": "438338ab-b9ee-4e82-9add-af1f9cf960a1",
+        "type": "TAGGED_STRUCTURAL",
+        "sourceId": "d2081f22-38ef-4e30-b32a-c56e0eb14545",
+        "targetId": "24f1f6db-8776-4a7c-8318-223306a555a4",
+        "tag": "defines"
+      },
+      {
+        "id": "6707353f-0bae-4ed1-b8f4-f745ab746258",
+        "type": "TAGGED_STRUCTURAL",
+        "sourceId": "24f1f6db-8776-4a7c-8318-223306a555a4",
+        "targetId": "059cb338-178c-437f-9f2c-ef5d44e73b6c",
+        "tag": "is specified by"
+      }
+    ],
+    "tags": [
+      {
+        "id": "fcf26102-3458-4176-a877-ac97d05b6413",
+        "name": "motivate"
+      },
+      {
+        "id": "ce03eda1-44ab-4eb2-a025-311e60f12cb8",
+        "name": "specifies"
+      },
+      {
+        "id": "08e2ace2-3099-4d7d-ab26-ccda5c4f99e7",
+        "name": "defines"
+      },
+      {
+        "id": "9a9791c7-e9ba-49b6-8c65-9fd1b7bf95b4",
+        "name": "is specified by"
+      }
+    ]
+  },
+  "defaultTagStyles": [
+    {
+      "tag": "motivate",
+      "color": "#e11d48",
+      "lineStyle": "solid",
+      "showTagLabel": true
+    },
+    {
+      "tag": "specifies",
+      "color": "#2563eb",
+      "lineStyle": "solid",
+      "showTagLabel": true
+    },
+    {
+      "tag": "defines",
+      "color": "#2563eb",
+      "lineStyle": "solid",
+      "showTagLabel": true
+    },
+    {
+      "tag": "is specified by",
+      "color": "#4f46e5",
+      "lineStyle": "solid",
+      "showTagLabel": true
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "d54d33a9-719a-43e6-9669-8afe87140cb8",
+      "name": "SD",
+      "visualRepresentation": {
+        "elements": [
+          {
+            "id": "b74def59-8857-43fb-a7b9-f35cd2370088",
+            "x": 280,
+            "y": 159,
+            "width": 120,
+            "height": 60
+          },
+          {
+            "id": "24f1f6db-8776-4a7c-8318-223306a555a4",
+            "x": 574,
+            "y": 328,
+            "width": 120,
+            "height": 60
+          },
+          {
+            "id": "059cb338-178c-437f-9f2c-ef5d44e73b6c",
+            "x": 276,
+            "y": 327,
+            "width": 120,
+            "height": 60
+          },
+          {
+            "id": "e4b1f05c-a912-4ec5-bade-e8b2025342ea",
+            "x": 275,
+            "y": 492,
+            "width": 120,
+            "height": 60
+          },
+          {
+            "id": "d449f730-1c44-472c-9ae9-66c33df57263",
+            "x": 568,
+            "y": 488,
+            "width": 140,
+            "height": 70
+          },
+          {
+            "id": "d2081f22-38ef-4e30-b32a-c56e0eb14545",
+            "x": 577,
+            "y": 150,
+            "width": 120,
+            "height": 60
+          }
+        ],
+        "links": [
+          {
+            "id": "f7fca226-8fa7-40db-a4aa-02221054514d"
+          },
+          {
+            "id": "eb3fbd12-043f-461d-8d28-07d0f4b6b405"
+          },
+          {
+            "id": "76eaa87a-96d5-4c32-a615-f7e44a89915b"
+          },
+          {
+            "id": "438338ab-b9ee-4e82-9add-af1f9cf960a1"
+          },
+          {
+            "id": "6707353f-0bae-4ed1-b8f4-f745ab746258"
+          }
+        ],
+        "tagStyles": []
+      }
+    }
+  ]
+}
